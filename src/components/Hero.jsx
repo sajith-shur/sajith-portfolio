@@ -21,26 +21,26 @@ const Hero = () => {
                             I use CRM data to find, convert and grow customers, from digital banking onboarding to B2B pipeline.
                         </p>
                         <p className="text-xl text-slate-400 max-w-2xl mx-auto lg:mx-0 mb-10 leading-loose font-medium">
-                            At Dynamic X Plus, a Cardiff CGI studio, I run HubSpot CRM and B2B lead generation, from finding and enriching prospects in Sales Navigator and Apollo to the sequences and reporting that turn them into conversations. Before that I spent nine years at Nations Trust Bank in acquisition, onboarding and consultative lending.
+                            At Dynamic X Plus, a Cardiff CGI and visualisation studio, I run HubSpot CRM and B2B lead generation, from finding and enriching prospects in Sales Navigator and Apollo to the sequences and reporting that turn them into conversations. Before that I spent nine years at Nations Trust Bank in acquisition, onboarding and consultative lending.
                         </p>
 
-                        <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12">
+                        <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 lg:gap-3 xl:gap-4 justify-center lg:justify-start mb-12">
                             <a
                                 href="#case-studies"
-                                className="inline-flex items-center justify-center px-8 py-3.5 border border-transparent text-base font-bold rounded-lg text-slate-900 bg-teal-400 hover:bg-teal-300 transition-colors shadow-[0_0_20px_rgba(45,212,191,0.3)] hover:shadow-[0_0_25px_rgba(45,212,191,0.5)]"
+                                className="inline-flex items-center justify-center lg:whitespace-nowrap px-8 lg:px-4 xl:px-8 py-3.5 border border-transparent text-base font-bold rounded-lg text-slate-900 bg-teal-400 hover:bg-teal-300 transition-colors shadow-[0_0_20px_rgba(45,212,191,0.3)] hover:shadow-[0_0_25px_rgba(45,212,191,0.5)]"
                             >
                                 See My Work
                             </a>
                             <a
                                 href="#contact"
-                                className="inline-flex items-center justify-center px-8 py-3.5 border-2 border-slate-600 text-base font-bold rounded-lg text-white bg-transparent hover:bg-slate-800 hover:border-slate-500 transition-colors"
+                                className="inline-flex items-center justify-center lg:whitespace-nowrap px-8 lg:px-4 xl:px-8 py-3.5 border-2 border-slate-600 text-base font-bold rounded-lg text-white bg-transparent hover:bg-slate-800 hover:border-slate-500 transition-colors"
                             >
                                 Get in Touch
                             </a>
                             <a
                                 href="/sajith-ranpa-cv.pdf"
                                 download="Sajith-Ranpa-CV"
-                                className="inline-flex items-center justify-center gap-2 px-8 py-3.5 border-2 border-slate-600 text-base font-bold rounded-lg text-white bg-transparent hover:bg-slate-800 hover:border-slate-500 transition-colors"
+                                className="inline-flex items-center justify-center lg:whitespace-nowrap gap-2 px-8 lg:px-4 xl:px-8 py-3.5 border-2 border-slate-600 text-base font-bold rounded-lg text-white bg-transparent hover:bg-slate-800 hover:border-slate-500 transition-colors"
                             >
                                 <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                                     <path d="M12 5v14M5 12l7 7 7-7" />

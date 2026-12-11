@@ -8,7 +8,7 @@ const CaseStudies = () => {
             title: "Turning Market Insight into Lending Growth",
             category: "Lending Growth",
             metric: "Consultative Sales",
-            description: "Used customer segmentation and consultative selling to unlock a resilient post-COVID lending audience and support strong disbursement performance.",
+            description: "Used customer segmentation and consultative selling to unlock a resilient post-COVID lending audience and build a high-quality loan book.",
             impact: "98% stable loan book over 5 years",
             shortOverview: "After moving into personal loans in the post-COVID period, I identified IT professionals as a resilient customer segment and introduced a consultative, financial planning-led sales approach that improved lending conversations, supported stronger disbursement, and created long-term portfolio value.",
             stats: [

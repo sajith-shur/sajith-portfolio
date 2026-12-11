@@ -5,7 +5,7 @@ const Experience = () => {
             title: "Business Development & Revenue Operations Executive",
             company: "Dynamic X Plus | Cardiff",
             period: "July 2026 – Present",
-            description: "I manage HubSpot CRM and B2B lead generation for a CGI and architectural visualisation studio that sells to UK residential developers and housebuilders. I set up the prospecting side from scratch, with Sales Navigator personas, saved searches and Apollo enrichment, and work with our HubSpot implementation partner on the pipeline, custom properties, workflow automation and reporting dashboard. I also write the email and LinkedIn sequences, and through CRM analysis I shortlisted 50 existing accounts for reactivation.",
+            description: "I manage HubSpot CRM and B2B lead generation for a Cardiff CGI, VR and visualisation studio working with clients across property development, construction, architecture, product design and infrastructure. I set up the prospecting side from scratch, with Sales Navigator personas, saved searches and Apollo enrichment, and work with our HubSpot implementation partner on the pipeline, custom properties, workflow automation and reporting dashboard. I also write the email and LinkedIn sequences, and through CRM analysis I shortlisted 50 existing accounts for reactivation.",
         },
         {
             title: "Freelance Consultant",
