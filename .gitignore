@@ -27,6 +27,14 @@ dist-ssr
 *.zip
 *.pdf
 *.docx
-#TEMP*
+\#TEMP*
 Antigravity.exe
 iloveimg-converted/
+
+# Stray local files in project root
+1771416190285.jpg
+iPhone-12-PRO-MAX-*.webp
+save_img.py
+
+# Firebase deploy cache
+.firebase/
