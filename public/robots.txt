@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://goranpa.com/sitemap.xml
