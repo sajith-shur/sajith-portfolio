@@ -2,22 +2,28 @@
 const Experience = () => {
     const experiences = [
         {
-            title: "Digital Marketing Strategist",
-            company: "GoRanpa / Freelance",
-            period: "Present",
-            description: "Supporting businesses through digital marketing, CRM-focused thinking, and customer journey optimisation. Building practical growth strategies, portfolio projects, and case-study-led solutions focused on visibility, engagement, and conversion.",
+            title: "Business Development & Revenue Operations Executive",
+            company: "Dynamic X Plus | Cardiff",
+            period: "July 2026 – Present",
+            description: "I manage HubSpot CRM and B2B lead generation for a CGI and architectural visualisation studio that sells to UK residential developers and housebuilders. I set up the prospecting side from scratch, with Sales Navigator personas, saved searches and Apollo enrichment, and work with our HubSpot implementation partner on the pipeline, custom properties, workflow automation and reporting dashboard. I also write the email and LinkedIn sequences, and through CRM analysis I shortlisted 50 existing accounts for reactivation.",
+        },
+        {
+            title: "Freelance Consultant",
+            company: "GoRanpa | Freelance",
+            period: "2024 – Present",
+            description: "Alongside my main role, I take on freelance digital marketing and social media work for small businesses, helping them grow their audience and turn engagement into enquiries.",
         },
         {
             title: "Deputy Manager – Digital Sales",
             company: "Nations Trust Bank PLC | Colombo",
             period: "May 2023 – Sep 2023",
-            description: "Led digital customer acquisition and engagement initiatives across fintech and banking products. Managed CRM-driven outreach, analysed customer behaviour, and supported re-engagement strategies for at-risk and inactive users.",
+            description: "Led digital customer acquisition and engagement initiatives across fintech and banking products. Managed CRM-driven outreach, analysed customer behaviour, and supported re-engagement strategies for at-risk and inactive users. Helped halve video KYC verification time, from eight minutes to four.",
         },
         {
             title: "Senior Assistant – Onboarding & Acquisitions",
             company: "Nations Trust Bank PLC",
             period: "Jan 2022 – May 2023",
-            description: "Supported digital acquisition for personal loans and card products. Helped optimise onboarding, customer follow-up, and KYC / AML-related processes to reduce friction and improve approvals.",
+            description: "Moved from regional business development into the bank's digital acquisition team. Supported digital acquisition for personal loans and card products. Helped optimise onboarding, customer follow-up, and KYC / AML-related processes to reduce friction and improve approvals.",
         },
         {
             title: "Cluster Lead – Business Development",

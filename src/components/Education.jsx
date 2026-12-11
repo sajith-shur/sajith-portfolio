@@ -9,7 +9,7 @@ const Education = () => {
         },
         {
             degree: "Diploma in Financial Technology",
-            school: "London School of Business",
+            school: "London School of Business and Social Sciences",
             period: "2022 – 2023",
             description: "Built knowledge in digital banking, fintech ecosystems, and technology-enabled financial services."
         },

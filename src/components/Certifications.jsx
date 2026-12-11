@@ -26,6 +26,11 @@ const Certifications = () => {
             name: "Keyword Research Course",
             issuer: "Semrush Academy",
             date: "Completed Jan 2024"
+        },
+        {
+            name: "Certified Professional Marketer (CPM Asia)",
+            issuer: "Asia Marketing Federation",
+            date: "Issued May 2019"
         }
     ];
 
@@ -38,7 +43,7 @@ const Certifications = () => {
                         Professional Certifications
                     </p>
                     <p className="mt-4 max-w-2xl text-lg text-gray-500 dark:text-slate-400 mx-auto">
-                        Industry-recognised certifications that support my work across digital marketing, content, social media, SEO, and data-led growth.
+                        Industry-recognised certifications that support my work across marketing, CRM and data-led growth.
                     </p>
                 </div>
 

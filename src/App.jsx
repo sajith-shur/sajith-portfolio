@@ -26,7 +26,7 @@ function App() {
       <Contact />
 
       <footer className="bg-slate-900 text-slate-400 py-8 text-center border-t border-slate-800">
-        <p>&copy; {new Date().getFullYear()} Sajith Ranpa. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Sajith Ranpa (Sajith Wickramasooriya). All rights reserved.</p>
       </footer>
     </div>
   );

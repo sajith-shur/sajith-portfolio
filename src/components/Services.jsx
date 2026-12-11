@@ -2,8 +2,8 @@
 const Services = () => {
     const services = [
         {
-            title: "CRM & Lifecycle Marketing",
-            description: "Customer engagement, retention thinking, journey optimisation, and reactivation strategy."
+            title: "CRM & Pipeline Management",
+            description: "HubSpot setup, lead sourcing, segmentation, workflow automation and reporting that keep pipeline clean and visible."
         },
         {
             title: "Customer Acquisition & Onboarding",
@@ -18,6 +18,8 @@ const Services = () => {
             description: "Using customer data, behaviour patterns, and performance insight to support better decisions."
         }
     ];
+
+    const tools = ["HubSpot Sales Hub", "LinkedIn Sales Navigator", "Apollo.io", "Microsoft Excel", "Google Analytics 4", "Canva"];
 
     return (
         <section id="services" className="py-20 bg-white dark:bg-slate-900">
@@ -35,6 +37,16 @@ const Services = () => {
                             <p className="text-gray-500 dark:text-gray-300">{service.description}</p>
                         </div>
                     ))}
+                </div>
+                <div className="mt-10 flex flex-col sm:flex-row sm:items-center gap-4">
+                    <h3 className="text-lg font-bold text-gray-900 dark:text-white shrink-0">Tools</h3>
+                    <ul className="flex flex-wrap gap-2">
+                        {tools.map((tool) => (
+                            <li key={tool} className="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold bg-slate-100 text-slate-500 dark:bg-slate-700 dark:text-slate-300">
+                                {tool}
+                            </li>
+                        ))}
+                    </ul>
                 </div>
             </div>
         </section>

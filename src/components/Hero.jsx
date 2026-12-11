@@ -15,13 +15,13 @@ const Hero = () => {
                             Sajith Ranpa
                         </h1>
                         <h2 className="text-2xl sm:text-3xl lg:text-4xl text-white font-bold mb-8 tracking-tight leading-snug">
-                            CRM, Lifecycle & <br className="hidden lg:block" />Digital Marketing Professional
+                            CRM, Growth & <br className="hidden lg:block" />Business Development
                         </h2>
                         <p className="mt-4 text-xl sm:text-2xl text-slate-200 max-w-2xl mx-auto lg:mx-0 mb-6 leading-relaxed font-bold">
-                            Combining banking discipline, customer insight, and digital strategy to drive measurable growth.
+                            I use CRM data to find, convert and grow customers, from digital banking onboarding to B2B pipeline.
                         </p>
                         <p className="text-xl text-slate-400 max-w-2xl mx-auto lg:mx-0 mb-10 leading-loose font-medium">
-                            I bring 9+ years of experience across banking, digital customer acquisition, onboarding, and growth-focused engagement, supported by an MSc in Strategic & Digital Marketing.
+                            At Dynamic X Plus, a Cardiff CGI studio, I run HubSpot CRM and B2B lead generation, from finding and enriching prospects in Sales Navigator and Apollo to the sequences and reporting that turn them into conversations. Before that I spent nine years at Nations Trust Bank in acquisition, onboarding and consultative lending.
                         </p>
 
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12">
@@ -29,13 +29,13 @@ const Hero = () => {
                                 href="#case-studies"
                                 className="inline-flex items-center justify-center px-8 py-3.5 border border-transparent text-base font-bold rounded-lg text-slate-900 bg-teal-400 hover:bg-teal-300 transition-colors shadow-[0_0_20px_rgba(45,212,191,0.3)] hover:shadow-[0_0_25px_rgba(45,212,191,0.5)]"
                             >
-                                View Case Studies
+                                See My Work
                             </a>
                             <a
                                 href="#contact"
                                 className="inline-flex items-center justify-center px-8 py-3.5 border-2 border-slate-600 text-base font-bold rounded-lg text-white bg-transparent hover:bg-slate-800 hover:border-slate-500 transition-colors"
                             >
-                                Let's Connect
+                                Get in Touch
                             </a>
                             <a
                                 href="/sajith-ranpa-cv.pdf"
@@ -53,15 +53,15 @@ const Hero = () => {
                         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 lg:gap-8 pt-8 border-t border-slate-700/50 max-w-3xl mx-auto lg:mx-0">
                             <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
                                 <span className="text-xl sm:text-2xl font-black text-white mb-1 whitespace-nowrap">9+ Years</span>
-                                <span className="text-sm font-medium text-slate-400">Banking & Growth Experience</span>
+                                <span className="text-sm font-medium text-slate-400">Banking and sales experience</span>
                             </div>
                             <div className="flex flex-col items-center lg:items-start text-center lg:text-left border-t sm:border-t-0 sm:border-l border-slate-700/50 pt-4 sm:pt-0 sm:pl-4 lg:pl-8">
-                                <span className="text-xl sm:text-2xl font-black text-white mb-1 whitespace-nowrap">3 Case Studies</span>
-                                <span className="text-sm font-medium text-slate-400">Real Business Outcomes</span>
+                                <span className="text-xl sm:text-2xl font-black text-white mb-1 whitespace-nowrap">50%</span>
+                                <span className="text-sm font-medium text-slate-400">Faster video KYC verification</span>
                             </div>
                             <div className="flex flex-col items-center lg:items-start text-center lg:text-left border-t sm:border-t-0 sm:border-l border-slate-700/50 pt-4 sm:pt-0 sm:pl-4 lg:pl-8">
-                                <span className="text-xl sm:text-2xl font-black text-white mb-1 whitespace-nowrap">MSc</span>
-                                <span className="text-sm font-medium text-slate-400">Strategic & Digital Marketing</span>
+                                <span className="text-xl sm:text-2xl font-black text-white mb-1 whitespace-nowrap">Bronze</span>
+                                <span className="text-sm font-medium text-slate-400">SLIM NASCO sales award, 2022</span>
                             </div>
                         </div>
                     </div>
@@ -76,7 +76,7 @@ const Hero = () => {
                             <div className="relative h-full w-full overflow-hidden z-10">
                                 <img
                                     src="/propic.png"
-                                    alt="Sajith Ranpa - CRM & Digital Marketing Professional"
+                                    alt="Portrait of Sajith Ranpa"
                                     className="w-full h-full object-cover object-top opacity-95 group-hover:opacity-100 transition-transform duration-700 group-hover:scale-[1.03]"
                                     loading="eager"
                                 />

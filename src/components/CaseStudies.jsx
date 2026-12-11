@@ -9,7 +9,7 @@ const CaseStudies = () => {
             category: "Lending Growth",
             metric: "Consultative Sales",
             description: "Used customer segmentation and consultative selling to unlock a resilient post-COVID lending audience and support strong disbursement performance.",
-            impact: "Strong disbursement performance",
+            impact: "98% stable loan book over 5 years",
             shortOverview: "After moving into personal loans in the post-COVID period, I identified IT professionals as a resilient customer segment and introduced a consultative, financial planning-led sales approach that improved lending conversations, supported stronger disbursement, and created long-term portfolio value.",
             stats: [
                 { value: "Resilient Segment", label: "IT professionals identified" },
@@ -28,7 +28,7 @@ const CaseStudies = () => {
                 "Post-COVID borrowing behaviour had changed",
                 "Many professionals had stronger savings and lower urgency to borrow",
                 "Traditional loan pitches were less effective",
-                "Personal lending was a new territory for me"
+                "Moved into personal lending with no existing client base"
             ],
             strategy: [
                 "Identified IT professionals as a resilient segment",
